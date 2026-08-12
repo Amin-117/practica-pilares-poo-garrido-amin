@@ -1,0 +1,22 @@
+{
+  "name": "poo-practica",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "ej1": "node --experimental-strip-types ej1.ts",
+    "ej2": "node --experimental-strip-types ej2.ts",
+    "ej3": "node --experimental-strip-types ej3.ts",
+    "ej4": "node --experimental-strip-types ej4.ts",
+    "ej5": "node --experimental-strip-types ej5.ts",
+    "build": "tsc"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@types/node": "^26.2.0",
+    "typescript": "^7.0.2"
+  }
+}
